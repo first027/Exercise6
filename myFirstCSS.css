@@ -1,0 +1,20 @@
+
+h1 {
+    color: darkred;
+    background-color: yellowgreen;
+    text-align: center;
+}
+h2 {
+    color: goldenrod;
+    text-align: center;
+    text-decoration-line: underline;
+}
+p {
+    color: rgb(142, 93, 160);
+    font-family: Tahoma, sans-serif;
+}
+ul {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(19, 102, 95);
+}
